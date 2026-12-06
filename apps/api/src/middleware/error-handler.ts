@@ -1,5 +1,5 @@
 import type { ErrorRequestHandler, RequestHandler } from "express";
-import { Prisma } from "@kost/database";
+import { Prisma } from "@pondok-hijau/database";
 import { z } from "zod";
 import { AppError } from "../lib/errors.ts";
 

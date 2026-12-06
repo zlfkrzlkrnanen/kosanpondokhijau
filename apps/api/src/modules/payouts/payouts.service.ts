@@ -1,4 +1,4 @@
-import { BookingStatus, InvoiceStatus, PayoutStatus, Role, prisma, type Prisma } from "@kost/database";
+import { BookingStatus, InvoiceStatus, PayoutStatus, Role, prisma, type Prisma } from "@pondok-hijau/database";
 import { isAdmin } from "../../lib/access.ts";
 import { payoutCode } from "../../lib/codes.ts";
 import { badRequest, forbidden, notFound, unprocessable } from "../../lib/errors.ts";

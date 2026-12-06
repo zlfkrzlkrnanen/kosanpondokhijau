@@ -1,4 +1,4 @@
-import { Role, prisma, type Prisma } from "@kost/database";
+import { Role, prisma, type Prisma } from "@pondok-hijau/database";
 import { badRequest, notFound } from "../../lib/errors.ts";
 import { buildMeta, toPagination } from "../../lib/pagination.ts";
 import { userSelect } from "../../lib/selects.ts";

@@ -1,4 +1,4 @@
-import { KostStatus, prisma, type Prisma } from "@kost/database";
+import { KostStatus, prisma, type Prisma } from "@pondok-hijau/database";
 import { getManagedKost, getManagedRoomType, isAdmin } from "../../lib/access.ts";
 import { availableRoomWhere } from "../../lib/availability.ts";
 import { addPeriod } from "../../lib/dates.ts";

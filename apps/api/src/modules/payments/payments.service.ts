@@ -9,7 +9,7 @@ import {
   type Payment,
   type Prisma,
   type Tx,
-} from "@kost/database";
+} from "@pondok-hijau/database";
 import { getGatewayClient } from "../../integrations/payment-gateway.ts";
 import {
   extractPaymentDetails,

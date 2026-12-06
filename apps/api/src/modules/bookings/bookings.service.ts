@@ -10,7 +10,7 @@ import {
   RoomStatus,
   prisma,
   type Tx,
-} from "@kost/database";
+} from "@pondok-hijau/database";
 import { assertOwnerOrAdmin, isAdmin } from "../../lib/access.ts";
 import { overlappingBookingWhere, syncRoomStatus } from "../../lib/availability.ts";
 import { bookingCode, invoiceNumber } from "../../lib/codes.ts";

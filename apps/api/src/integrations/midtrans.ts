@@ -1,4 +1,4 @@
-import { PaymentMethod, PaymentStatus } from "@kost/database";
+import { PaymentMethod, PaymentStatus } from "@pondok-hijau/database";
 import { config } from "../config/env.ts";
 import { badGateway, notImplemented } from "../lib/errors.ts";
 import { safeEqual, sha512 } from "../lib/security.ts";

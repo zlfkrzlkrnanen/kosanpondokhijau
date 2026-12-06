@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { prisma, type Prisma } from "@kost/database";
+import { prisma, type Prisma } from "@pondok-hijau/database";
 import { z } from "zod";
 import { buildMeta, paginationQuery, toPagination } from "../../lib/pagination.ts";
 import { ok } from "../../lib/response.ts";

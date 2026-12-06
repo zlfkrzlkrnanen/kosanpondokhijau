@@ -1,5 +1,5 @@
 import type { Request, RequestHandler } from "express";
-import { Role, prisma } from "@kost/database";
+import { Role, prisma } from "@pondok-hijau/database";
 import { forbidden, unauthorized } from "../lib/errors.ts";
 import { verifyAccessToken } from "../lib/security.ts";
 import type { AuthUser } from "../types/express.ts";

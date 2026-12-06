@@ -1,4 +1,4 @@
-import { BookingStatus, RoomStatus, prisma, type Prisma } from "@kost/database";
+import { BookingStatus, RoomStatus, prisma, type Prisma } from "@pondok-hijau/database";
 import { assertOwnerOrAdmin, getManagedKost } from "../../lib/access.ts";
 import { syncRoomStatus } from "../../lib/availability.ts";
 import { badRequest, conflict, notFound } from "../../lib/errors.ts";

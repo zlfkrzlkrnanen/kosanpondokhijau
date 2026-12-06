@@ -1,4 +1,4 @@
-import type { RentPeriod } from "@kost/database";
+import type { RentPeriod } from "@pondok-hijau/database";
 
 const MONTHS_PER_PERIOD: Partial<Record<RentPeriod, number>> = {
   MONTHLY: 1,

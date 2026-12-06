@@ -1,4 +1,4 @@
-import { BookingStatus, ComplaintStatus, Role, prisma, type Prisma } from "@kost/database";
+import { BookingStatus, ComplaintStatus, Role, prisma, type Prisma } from "@pondok-hijau/database";
 import { assertOwnerOrAdmin, isAdmin } from "../../lib/access.ts";
 import { badRequest, forbidden, notFound } from "../../lib/errors.ts";
 import { notify } from "../../lib/notify.ts";

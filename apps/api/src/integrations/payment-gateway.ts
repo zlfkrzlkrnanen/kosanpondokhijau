@@ -1,4 +1,4 @@
-import { PaymentGateway, type Prisma } from "@kost/database";
+import { PaymentGateway, type Prisma } from "@pondok-hijau/database";
 import { notImplemented } from "../lib/errors.ts";
 import { createMidtransClient } from "./midtrans.ts";
 

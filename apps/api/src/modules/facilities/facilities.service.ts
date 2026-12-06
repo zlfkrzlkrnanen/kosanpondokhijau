@@ -1,4 +1,4 @@
-import { prisma } from "@kost/database";
+import { prisma } from "@pondok-hijau/database";
 import type {
   CreateFacilityInput,
   FacilitiesListQuery,

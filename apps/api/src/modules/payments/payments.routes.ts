@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { Role } from "@kost/database";
+import { Role } from "@pondok-hijau/database";
 import type { MidtransNotification } from "../../integrations/midtrans.ts";
 import { audit } from "../../lib/audit.ts";
 import { ok } from "../../lib/response.ts";

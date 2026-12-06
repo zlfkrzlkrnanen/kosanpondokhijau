@@ -1,4 +1,4 @@
-import { BookingStatus, RoomStatus, type Prisma, type Tx } from "@kost/database";
+import { BookingStatus, RoomStatus, type Prisma, type Tx } from "@pondok-hijau/database";
 
 /** Status booking yang masih "memegang" kamar sehingga tidak boleh dipesan ulang. */
 export const HOLDING_STATUSES: BookingStatus[] = [

@@ -1,4 +1,4 @@
-import { prisma, type Tx } from "@kost/database";
+import { prisma, type Tx } from "@pondok-hijau/database";
 
 /** Nilai default pengaturan platform bila belum ada di tabel `settings`. */
 export const SETTING_DEFAULTS = {

@@ -1,4 +1,4 @@
-import { Role, prisma, type NotificationType, type Prisma, type Tx } from "@kost/database";
+import { Role, prisma, type NotificationType, type Prisma, type Tx } from "@pondok-hijau/database";
 
 export interface NotificationInput {
   userId: string;

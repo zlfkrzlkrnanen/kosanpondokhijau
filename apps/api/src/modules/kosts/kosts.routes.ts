@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { Role } from "@kost/database";
+import { Role } from "@pondok-hijau/database";
 import { audit } from "../../lib/audit.ts";
 import { created, ok } from "../../lib/response.ts";
 import { idParam } from "../../lib/schemas.ts";

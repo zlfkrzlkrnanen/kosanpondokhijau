@@ -6,7 +6,7 @@ import {
   prisma,
   type Prisma,
   type Tx,
-} from "@kost/database";
+} from "@pondok-hijau/database";
 import { isAdmin } from "../../lib/access.ts";
 import { badRequest, forbidden, notFound, unprocessable } from "../../lib/errors.ts";
 import { money } from "../../lib/money.ts";

@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import bcrypt from "bcryptjs";
 import jwt, { type SignOptions } from "jsonwebtoken";
-import type { Role } from "@kost/database";
+import type { Role } from "@pondok-hijau/database";
 import { config } from "../config/env.ts";
 
 const BCRYPT_ROUNDS = 10;

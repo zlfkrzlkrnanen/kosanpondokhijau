@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { prisma } from "@kost/database";
+import { prisma } from "@pondok-hijau/database";
 import { z } from "zod";
 import { audit } from "../../lib/audit.ts";
 import { badRequest } from "../../lib/errors.ts";

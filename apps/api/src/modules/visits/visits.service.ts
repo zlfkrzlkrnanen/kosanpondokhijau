@@ -1,4 +1,4 @@
-import { KostStatus, Role, VisitStatus, prisma, type Prisma } from "@kost/database";
+import { KostStatus, Role, VisitStatus, prisma, type Prisma } from "@pondok-hijau/database";
 import { isAdmin } from "../../lib/access.ts";
 import { badRequest, forbidden, notFound } from "../../lib/errors.ts";
 import { notify } from "../../lib/notify.ts";

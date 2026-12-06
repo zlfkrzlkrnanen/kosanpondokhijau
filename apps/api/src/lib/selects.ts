@@ -1,4 +1,4 @@
-import type { Prisma } from "@kost/database";
+import type { Prisma } from "@pondok-hijau/database";
 
 /** Field user yang aman dikirim ke client (tanpa `passwordHash`). */
 export const userSelect = {

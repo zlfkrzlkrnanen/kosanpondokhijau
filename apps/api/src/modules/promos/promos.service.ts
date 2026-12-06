@@ -1,4 +1,4 @@
-import { DiscountType, prisma, type Prisma, type Promo, type Tx } from "@kost/database";
+import { DiscountType, prisma, type Prisma, type Promo, type Tx } from "@pondok-hijau/database";
 import { notFound, unprocessable } from "../../lib/errors.ts";
 import { money, minMoney, percentOf, type Money } from "../../lib/money.ts";
 import { buildMeta, toPagination } from "../../lib/pagination.ts";

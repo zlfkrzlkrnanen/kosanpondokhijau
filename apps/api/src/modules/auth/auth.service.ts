@@ -1,4 +1,4 @@
-import { Role, prisma } from "@kost/database";
+import { Role, prisma } from "@pondok-hijau/database";
 import { config } from "../../config/env.ts";
 import { addMinutes } from "../../lib/dates.ts";
 import { conflict, forbidden, unauthorized } from "../../lib/errors.ts";

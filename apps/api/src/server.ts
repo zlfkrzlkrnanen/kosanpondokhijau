@@ -1,4 +1,4 @@
-import { prisma } from "@kost/database";
+import { prisma } from "@pondok-hijau/database";
 import { createApp } from "./app.ts";
 import { config } from "./config/env.ts";
 import { startExpiryJob } from "./jobs/expire-bookings.ts";

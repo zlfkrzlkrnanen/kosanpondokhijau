@@ -1,4 +1,4 @@
-import { prisma } from "@kost/database";
+import { prisma } from "@pondok-hijau/database";
 import { notFound } from "../../lib/errors.ts";
 import { buildMeta, toPagination } from "../../lib/pagination.ts";
 import type { AuthUser } from "../../types/express.ts";

@@ -1,4 +1,4 @@
-import { Prisma } from "@kost/database";
+import { Prisma } from "@pondok-hijau/database";
 
 export type Money = Prisma.Decimal;
 export type MoneyInput = Prisma.Decimal | number | string;

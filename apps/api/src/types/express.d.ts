@@ -1,4 +1,4 @@
-import type { Role } from "@kost/database";
+import type { Role } from "@pondok-hijau/database";
 
 export interface AuthUser {
   id: string;

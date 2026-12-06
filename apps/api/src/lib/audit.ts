@@ -1,5 +1,5 @@
 import type { Request } from "express";
-import { prisma, type Prisma } from "@kost/database";
+import { prisma, type Prisma } from "@pondok-hijau/database";
 
 export interface AuditEntry {
   /** Contoh: `KOST_APPROVED`, `PAYOUT_PAID`. */

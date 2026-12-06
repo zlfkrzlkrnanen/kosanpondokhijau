@@ -1,4 +1,4 @@
-import { BookingStatus, prisma } from "@kost/database";
+import { BookingStatus, prisma } from "@pondok-hijau/database";
 import { assertOwnerOrAdmin } from "../../lib/access.ts";
 import { badRequest, conflict, notFound } from "../../lib/errors.ts";
 import { notify } from "../../lib/notify.ts";

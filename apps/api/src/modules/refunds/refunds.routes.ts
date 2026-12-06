@@ -3,7 +3,7 @@ import { audit } from "../../lib/audit.ts";
 import { ok } from "../../lib/response.ts";
 import { idParam } from "../../lib/schemas.ts";
 import { adminOnly, authenticate, authorize, currentUser } from "../../middleware/auth.ts";
-import { Role } from "@kost/database";
+import { Role } from "@pondok-hijau/database";
 import {
   approveRefundSchema,
   completeRefundSchema,

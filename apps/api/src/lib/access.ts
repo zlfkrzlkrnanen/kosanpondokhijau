@@ -1,4 +1,4 @@
-import { Role, prisma } from "@kost/database";
+import { Role, prisma } from "@pondok-hijau/database";
 import type { AuthUser } from "../types/express.ts";
 import { forbidden, notFound } from "./errors.ts";
 

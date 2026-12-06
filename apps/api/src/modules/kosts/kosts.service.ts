@@ -1,4 +1,4 @@
-import { KostStatus, RoomStatus, prisma, type Prisma } from "@kost/database";
+import { KostStatus, RoomStatus, prisma, type Prisma } from "@pondok-hijau/database";
 import { HOLDING_STATUSES } from "../../lib/availability.ts";
 import { badRequest, conflict, notFound } from "../../lib/errors.ts";
 import { notify, notifyAdmins } from "../../lib/notify.ts";
